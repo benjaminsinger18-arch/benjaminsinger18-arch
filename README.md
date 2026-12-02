@@ -45,6 +45,12 @@ My favorite project. Could not find enough good free info on fantasy for non-foo
 </td>
 <td width="50%" valign="top">
 
+### [Advanced Nuclear Tracker](https://github.com/benjaminsinger18-arch/filing-analyzer/tree/main/src/app/nuclear)
+
+Which nuclear startups can afford to finish building? Cash, burn and runway for 5 public companies, pulled from SEC filings. Plus 14 private fission and fusion companies, every stat sourced.
+
+`Next.js 16` `SEC EDGAR` `Recharts` `Built on Filing Analyzer`
+
 </td>
 </tr>
 </table>
