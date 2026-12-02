@@ -51,6 +51,8 @@ Which nuclear startups can afford to finish building? Cash, burn and runway for 
 
 `Next.js 16` `SEC EDGAR` `Recharts` `Built on Filing Analyzer`
 
+[Live](https://filing-analyzer.vercel.app/nuclear)
+
 </td>
 </tr>
 </table>
