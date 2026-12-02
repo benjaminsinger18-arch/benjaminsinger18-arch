@@ -40,7 +40,7 @@ My favorite project. Could not find enough good free info on fantasy for non-foo
 
 `React 18` `Vite` `Express` `Claude` `Turso` `Stripe` `Expo`
 
-[Live](https://fantasy-rater.vercel.app)
+[Live](https://raterzone.xyz)
 
 </td>
 <td width="50%" valign="top">
