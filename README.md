@@ -19,7 +19,7 @@ Helps me quickly cut through the noise and understand how a public company is fa
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/benjaminsinger18-arch/potluck-gtm/main/apps/web/public/icon-192.png" width="28" alt="Potluck icon"> [Potluck](https://github.com/benjaminsinger18-arch/potluck-gtm) · 🚧 in progress
+### <a href="https://github.com/benjaminsinger18-arch/potluck-gtm"><img src="https://raw.githubusercontent.com/benjaminsinger18-arch/potluck-gtm/main/apps/web/public/icon-192.png" width="28" alt="Potluck icon"></a> [Potluck](https://github.com/benjaminsinger18-arch/potluck-gtm) · 🚧 in progress
 
 Still building. Came out of a need at FLEXOPTIX: go-to-market that is cheap and secure. Free, no account, data stays encrypted on your device. Finds who to reach, spots when they're ready, drafts the first email. Never sends anything.
 
