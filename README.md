@@ -19,15 +19,13 @@ Helps me quickly cut through the noise and understand how a public company is fa
 </td>
 <td width="50%" valign="top">
 
-### [Clothing Scanner](https://github.com/benjaminsinger18-arch/clothing-scanner)
+### [Potluck](https://github.com/benjaminsinger18-arch/potluck-gtm) · 🚧 in progress
 
-Photograph any garment and get what it is, what it costs new and resale, what to wear it with, and a closet that tracks cost-per-wear. Needs a model API key though.
+Still building. Came out of a need at FLEXOPTIX: go-to-market that is cheap and secure. Free, no account, data stays encrypted on your device. Finds who to reach, spots when they're ready, drafts the first email. Never sends anything.
 
-`Expo 54` `React Native` `Express` `Claude` `81-image eval set`
+`React` `TypeScript` `Vitest` `Any AI or none` `npx potluck-gtm`
 
-[![Clothing Scanner](https://raw.githubusercontent.com/benjaminsinger18-arch/clothing-scanner/master/docs/images/hero.png)](https://github.com/benjaminsinger18-arch/clothing-scanner)
-
-[Live demo](https://clothing-scanner-server.vercel.app)
+[Live](https://potluck-gtm.vercel.app)
 
 </td>
 </tr>
