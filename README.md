@@ -43,7 +43,7 @@ My favorite project. Could not find enough good free info on fantasy for non-foo
 </td>
 <td width="50%" valign="top">
 
-### <a href="https://signal-trainer.vercel.app"><img src="assets/signal-trainer.svg" width="28" alt="Signal Trainer icon"></a> [Signal Trainer](https://signal-trainer.vercel.app)
+### <a href="https://signal-trainer.vercel.app"><img src="https://raw.githubusercontent.com/benjaminsinger18-arch/benjaminsinger18-arch/master/assets/signal-trainer.svg" width="28" alt="Signal Trainer icon"></a> [Signal Trainer](https://signal-trainer.vercel.app)
 
 Grades a resume or LinkedIn 0-100 for a target job. Signal, agency, ownership. Rewrites the weak lines, says what to delete, benchmarks you against a top-10% peer.
 
