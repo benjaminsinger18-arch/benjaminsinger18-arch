@@ -43,13 +43,13 @@ My favorite project. Could not find enough good free info on fantasy for non-foo
 </td>
 <td width="50%" valign="top">
 
-### [Advanced Nuclear Tracker](https://github.com/benjaminsinger18-arch/filing-analyzer/tree/main/src/app/nuclear)
+### <a href="https://signal-trainer.vercel.app"><img src="assets/signal-trainer.svg" width="28" alt="Signal Trainer icon"></a> [Signal Trainer](https://signal-trainer.vercel.app)
 
-Which nuclear startups can afford to finish building? Cash, burn and runway for 5 public companies, pulled from SEC filings. Plus 14 private fission and fusion companies, every stat sourced.
+Grades a resume or LinkedIn 0-100 for a target job. Signal, agency, ownership. Rewrites the weak lines, says what to delete, benchmarks you against a top-10% peer.
 
-`Next.js 16` `SEC EDGAR` `Recharts` `Built on Filing Analyzer`
+`Next.js 15` `React 19` `Tailwind` `Gemini` `BLS + O*NET data`
 
-[Live](https://filing-analyzer.vercel.app/nuclear)
+[Live](https://signal-trainer.vercel.app)
 
 </td>
 </tr>
