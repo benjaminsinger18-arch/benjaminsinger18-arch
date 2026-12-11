@@ -12,9 +12,11 @@ In my free time, I like using AI to build things. I have tried lots of different
 
 Helps me quickly cut through the noise and understand how a public company is faring.
 
-`Next.js 16` `TypeScript` `Recharts` `KaTeX` `65 tests`
+`Next.js 16` `TypeScript` `Recharts` `KaTeX` `115 tests`
 
-[![Filing Analyzer](https://raw.githubusercontent.com/benjaminsinger18-arch/filing-analyzer/main/docs/images/hero.png)](https://github.com/benjaminsinger18-arch/filing-analyzer)
+[Live](https://filing-analyzer.vercel.app) · [Code](https://github.com/benjaminsinger18-arch/filing-analyzer)
+
+[![Filing Analyzer](https://raw.githubusercontent.com/benjaminsinger18-arch/benjaminsinger18-arch/master/assets/filing-analyzer.png)](https://filing-analyzer.vercel.app)
 
 </td>
 <td width="50%" valign="top">
@@ -25,7 +27,9 @@ Still building. Came out of a need at FLEXOPTIX: go-to-market that is cheap and 
 
 `React` `TypeScript` `Vitest` `Any AI or none` `npx potluck-gtm`
 
-[Live](https://potluck-gtm.vercel.app)
+[Live](https://potluck-gtm.vercel.app) · [Code](https://github.com/benjaminsinger18-arch/potluck-gtm)
+
+[![Potluck](https://raw.githubusercontent.com/benjaminsinger18-arch/benjaminsinger18-arch/master/assets/potluck.png)](https://potluck-gtm.vercel.app)
 
 </td>
 </tr>
@@ -36,9 +40,11 @@ Still building. Came out of a need at FLEXOPTIX: go-to-market that is cheap and 
 
 My favorite project. Could not find enough good free info on fantasy for non-football fanatics in casual leagues (like me). Kept getting scammed by my friends with no life. Made this tool and now holding my own because of it.
 
-`React 18` `Vite` `Express` `Claude` `Turso` `Stripe` `Expo`
+`React 18` `Vite` `Express` `Gemini` `Turso` `Stripe` `Expo`
 
-[Live](https://raterzone.xyz)
+[Live](https://raterzone.xyz) · [Code](https://github.com/benjaminsinger18-arch/fantasy-rater)
+
+[![FantasyRater](https://raw.githubusercontent.com/benjaminsinger18-arch/benjaminsinger18-arch/master/assets/fantasy-rater.png)](https://raterzone.xyz)
 
 </td>
 <td width="50%" valign="top">
@@ -50,6 +56,8 @@ Grades a resume or LinkedIn 0-100 for a target job. Signal, agency, ownership. R
 `Next.js 15` `React 19` `Tailwind` `Gemini` `BLS + O*NET data`
 
 [Live](https://signal-trainer.vercel.app)
+
+[![Signal Trainer](https://raw.githubusercontent.com/benjaminsinger18-arch/benjaminsinger18-arch/master/assets/signal-trainer.png)](https://signal-trainer.vercel.app)
 
 </td>
 </tr>
