@@ -12,7 +12,7 @@ In my free time, I like using AI to build things. I have tried lots of different
 
 Helps me quickly cut through the noise and understand how a public company is faring.
 
-`Next.js 16` `TypeScript` `Recharts` `KaTeX` `115 tests`
+`Next.js 16` `TypeScript` `Recharts` `KaTeX` `74 tests`
 
 [Live](https://filing-analyzer.vercel.app) · [Code](https://github.com/benjaminsinger18-arch/filing-analyzer)
 
