@@ -2,7 +2,7 @@
 
 BSBA recent graduate (Babson '26). Currently doing GTM & operations at FLEXOPTIX. Love to push AI to its limits and build cool things.
 
-In my free time, I like using AI to build things. I have tried lots of different models, and settled on Claude. I like its easily editable plan format and focus on asking for permission before it does something crazy. I also have an MCP set up that lets me use the free versions of Gemini and Copilot as mini agents to do simple tasks.
+I have tried lots of different models, and settled on Claude. I like its easily editable plan format and focus on asking for permission before it does something crazy. I also have an MCP set up that lets me use the free versions of Gemini and Copilot as mini agents to do simple tasks.
 
 ## Projects
 
