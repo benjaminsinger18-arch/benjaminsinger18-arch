@@ -25,7 +25,7 @@ Helps me quickly cut through the noise and understand how a public company is fa
 
 ### <a href="https://github.com/benjaminsinger18-arch/potluck-gtm"><img src="https://raw.githubusercontent.com/benjaminsinger18-arch/potluck-gtm/main/apps/web/public/icon-192.png" width="28" alt="Potluck icon"></a> [Potluck](https://github.com/benjaminsinger18-arch/potluck-gtm) · 🚧 in progress
 
-Still building. Came out of a need at FLEXOPTIX: go-to-market that is cheap and secure. Free, no account, data stays encrypted on your device. Finds who to reach, spots when they're ready, drafts the first email. Never sends anything.
+Still building. Came out of a need at FLEXOPTIX: GTM that is cheap and secure. My goal to help other people who were in the same situation as me at work: In charge of increasing/improving outreach, without access to a paid GTM tool.
 
 `React` `TypeScript` `Vitest` `Any AI or none` `npx potluck-gtm`
 
@@ -53,7 +53,7 @@ My favorite project. Could not find enough good free info on fantasy for non-foo
 
 ### <a href="https://signal-trainer.vercel.app"><img src="https://raw.githubusercontent.com/benjaminsinger18-arch/benjaminsinger18-arch/master/assets/signal-trainer.svg" width="28" alt="Signal Trainer icon"></a> [Signal Trainer](https://signal-trainer.vercel.app)
 
-Grades a resume or LinkedIn 0-100 for a target job. Signal, agency, ownership. Rewrites the weak lines, says what to delete, benchmarks you against a top-10% peer.
+Grades a resume or LinkedIn 0-100 for a target job. Built this to help some of my friends polish their profiles. There's also a "find your fit" form to fill out for younger individuals who may not yet know what they want to do.
 
 `Next.js 15` `React 19` `Tailwind` `Gemini` `BLS + O*NET data`
 
