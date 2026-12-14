@@ -57,7 +57,7 @@ Grades a resume or LinkedIn 0-100 for a target job. Built this to help some of m
 
 `Next.js 15` `React 19` `Tailwind` `Gemini` `BLS + O*NET data`
 
-[Live](https://signal-trainer.vercel.app)
+[Live](https://signal-trainer.vercel.app) · [Code](https://github.com/benjaminsinger18-arch/signal-trainer)
 
 [![Signal Trainer](https://raw.githubusercontent.com/benjaminsinger18-arch/benjaminsinger18-arch/master/assets/signal-trainer.png)](https://signal-trainer.vercel.app)
 
