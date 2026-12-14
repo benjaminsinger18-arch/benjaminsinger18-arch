@@ -14,7 +14,7 @@ I have tried lots of different models, and settled on Claude. I like its easily 
 
 Always felt like SEC filings were annoyingly hard to read. It's always so time-consuming to find the actual numbers and extract insights. This tool analyzes 10-Ks or 10-Qs for any NYSE public company. I use this when deciding what new stocks to invest in. I understand the value of market hype and qualitative factors, but the info from the financial statements themselves is always useful.
 
-`Next.js 16` `TypeScript` `Recharts` `KaTeX` `74 tests`
+`Next.js 16` `TypeScript` `Recharts` `KaTeX` `88 tests`
 
 [Live](https://filing-analyzer.vercel.app) · [Code](https://github.com/benjaminsinger18-arch/filing-analyzer)
 
@@ -70,7 +70,7 @@ Grades a resume or LinkedIn 0-100 for a target job. Built this to help some of m
 
 Who has the cash to build reactors. Nightly pipeline: SEC filings, federal awards, EIA, FRED. Cash, burn, runway per company.
 
-`Next.js` `TypeScript` `GitHub Actions` `41 tests`
+`Next.js` `TypeScript` `GitHub Actions` `45 tests`
 
 [Live](https://nuclear-tracker.vercel.app) · [Code](https://github.com/benjaminsinger18-arch/nuclear-tracker)
 
