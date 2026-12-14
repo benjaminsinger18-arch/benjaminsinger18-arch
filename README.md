@@ -63,32 +63,6 @@ Grades a resume or LinkedIn 0-100 for a target job. Built this to help some of m
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Nuclear Tracker](https://github.com/benjaminsinger18-arch/nuclear-tracker)
-
-Who has the cash to build reactors. Nightly pipeline: SEC filings, federal awards, EIA, FRED. Cash, burn, runway per company.
-
-`Next.js` `TypeScript` `GitHub Actions` `45 tests`
-
-[Live](https://nuclear-tracker.vercel.app) · [Code](https://github.com/benjaminsinger18-arch/nuclear-tracker)
-
-[![Nuclear Tracker](https://raw.githubusercontent.com/benjaminsinger18-arch/nuclear-tracker/main/docs/hero.png)](https://nuclear-tracker.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### [Bohnanza Bot Lab](https://github.com/benjaminsinger18-arch/bohnanza-sim)
-
-Python simulator. 14 bot strategies play thousands of games. Win rates with confidence intervals.
-
-`Python` `pytest` `Simulation`
-
-[Code](https://github.com/benjaminsinger18-arch/bohnanza-sim)
-
-</td>
-</tr>
 </table>
 
 ## Stack
