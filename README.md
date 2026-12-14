@@ -1,5 +1,7 @@
 # Benjamin Singer
 
+Accounting grad (Babson '26). GTM & Operations at FLEXOPTIX. Build finance and data tools with AI.
+
 In my free time, I like using AI to build things. I have tried lots of different models, and settled on Claude. I like its easily editable plan format and focus on asking for permission before it does something crazy. I also have an MCP set up that lets me use the free versions of Gemini and Copilot as mini agents to do simple tasks.
 
 ## Projects
@@ -61,6 +63,32 @@ Grades a resume or LinkedIn 0-100 for a target job. Signal, agency, ownership. R
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Nuclear Tracker](https://github.com/benjaminsinger18-arch/nuclear-tracker)
+
+Who has the cash to build reactors. Nightly pipeline: SEC filings, federal awards, EIA, FRED. Cash, burn, runway per company.
+
+`Next.js` `TypeScript` `GitHub Actions` `41 tests`
+
+[Live](https://nuclear-tracker.vercel.app) · [Code](https://github.com/benjaminsinger18-arch/nuclear-tracker)
+
+[![Nuclear Tracker](https://raw.githubusercontent.com/benjaminsinger18-arch/nuclear-tracker/main/docs/hero.png)](https://nuclear-tracker.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### [Bohnanza Bot Lab](https://github.com/benjaminsinger18-arch/bohnanza-sim)
+
+Python simulator. 14 bot strategies play thousands of games. Win rates with confidence intervals.
+
+`Python` `pytest` `Simulation`
+
+[Code](https://github.com/benjaminsinger18-arch/bohnanza-sim)
+
+</td>
+</tr>
 </table>
 
 ## Stack
@@ -72,9 +100,11 @@ Grades a resume or LinkedIn 0-100 for a target job. Signal, agency, ownership. R
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
 ## Contact
 
-benjamin.singer18@gmail.com
+benjamin.singer18@gmail.com · [LinkedIn](https://www.linkedin.com/in/benjamin-singer7)
