@@ -12,7 +12,7 @@ I have tried lots of different models, and settled on Claude. I like its easily 
 
 ### [Filing Analyzer](https://github.com/benjaminsinger18-arch/filing-analyzer)
 
-Helps me quickly cut through the noise and understand how a public company is faring.
+Always felt like SEC filings were annoyingly hard to read. It's always so time-consuming to find the actual numbers and extract insights. This tool analyzes 10-Ks or 10-Qs for any NYSE public company. I use this when deciding
 
 `Next.js 16` `TypeScript` `Recharts` `KaTeX` `74 tests`
 
