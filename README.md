@@ -2,8 +2,7 @@
 
 BSBA recent graduate (Babson '26). Currently doing GTM & operations at FLEXOPTIX. Love to push AI to its limits and build cool things.
 
-I have tried lots of different models, and settled on Claude. I like its easily editable plan format and focus on asking for permission before it does something crazy. I also have an agent swarm MCP set up that lets me use the free versions of many other models.
-
+I have tried lots of different models, and settled on Claude. I like its easily editable plan format and focus on asking for permission before it does something crazy. I also have an agent swarm MCP that connects to the free version of other models.
 ## Projects
 
 <table>
