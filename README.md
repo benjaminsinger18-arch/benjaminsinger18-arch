@@ -24,8 +24,7 @@ Always felt like SEC filings were annoyingly hard to read. It's always so time-c
 
 ### <a href="https://github.com/benjaminsinger18-arch/potluck-gtm"><img src="https://raw.githubusercontent.com/benjaminsinger18-arch/potluck-gtm/main/apps/web/public/icon-192.png" width="28" alt="Potluck icon"></a> [Potluck](https://github.com/benjaminsinger18-arch/potluck-gtm) · 🚧 in progress
 
-Still building. Came out of a need at FLEXOPTIX: GTM that is cheap and secure. My goal to help other people who were in the same situation as me at work: In charge of increasing/improving outreach, without access to a paid GTM tool.
-
+Still building. Came out of a need at FLEXOPTIX: GTM that is cheap and secure. I wanted to create a tool that could handle prospecting for a niche industry, and rank target accounts based on custom rules.
 `React` `TypeScript` `Vitest` `Any AI or none` `npx potluck-gtm`
 
 [Live](https://potluck-gtm.vercel.app) · [Code](https://github.com/benjaminsinger18-arch/potluck-gtm)
